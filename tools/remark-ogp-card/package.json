@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "dependencies": {
-    "open-graph-scraper": "6.14.2",
+    "open-graph-scraper": "6.15.0",
     "unist-builder": "4.0.0",
     "unist-util-visit": "5.2.0"
   },
